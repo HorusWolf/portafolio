@@ -1,0 +1,118 @@
+{
+  "source": "World Bank Open Data",
+  "sourceUrl": "https://data.worldbank.org",
+  "api": "https://api.worldbank.org/v2",
+  "years": [2000, 2024],
+  "countries": [
+    { "iso3": "NIC", "name": "Nicaragua", "focus": true },
+    { "iso3": "CRI", "name": "Costa Rica" },
+    { "iso3": "HND", "name": "Honduras" },
+    { "iso3": "GTM", "name": "Guatemala" },
+    { "iso3": "SLV", "name": "El Salvador" },
+    { "iso3": "PAN", "name": "Panamá" },
+    { "iso3": "DOM", "name": "República Dominicana" },
+    { "iso3": "MEX", "name": "México" }
+  ],
+  "indicators": [
+    {
+      "slug": "crecimiento-pib",
+      "code": "NY.GDP.MKTP.KD.ZG",
+      "name": "Crecimiento del PIB",
+      "short": "PIB",
+      "unit": "percent",
+      "decimals": 1,
+      "direction": "up",
+      "note": "Variación anual del producto interno bruto a precios constantes."
+    },
+    {
+      "slug": "pib-por-persona",
+      "code": "NY.GDP.PCAP.CD",
+      "name": "PIB por persona",
+      "short": "PIB per cápita",
+      "unit": "usd",
+      "decimals": 0,
+      "direction": "up",
+      "note": "Producto interno bruto dividido entre la población, en dólares corrientes."
+    },
+    {
+      "slug": "inflacion",
+      "code": "FP.CPI.TOTL.ZG",
+      "name": "Inflación",
+      "short": "Inflación",
+      "unit": "percent",
+      "decimals": 1,
+      "direction": "down",
+      "note": "Variación anual del índice de precios al consumidor."
+    },
+    {
+      "slug": "desempleo",
+      "code": "SL.UEM.TOTL.ZS",
+      "name": "Desempleo",
+      "short": "Desempleo",
+      "unit": "percent",
+      "decimals": 1,
+      "direction": "down",
+      "note": "Población desocupada como porcentaje de la fuerza laboral (estimación modelada de la OIT)."
+    },
+    {
+      "slug": "poblacion",
+      "code": "SP.POP.TOTL",
+      "name": "Población",
+      "short": "Población",
+      "unit": "people",
+      "decimals": 0,
+      "direction": "neutral",
+      "note": "Población total residente, estimada a mitad de año."
+    },
+    {
+      "slug": "esperanza-de-vida",
+      "code": "SP.DYN.LE00.IN",
+      "name": "Esperanza de vida",
+      "short": "Esperanza de vida",
+      "unit": "years",
+      "decimals": 1,
+      "direction": "up",
+      "note": "Años que se espera que viva un recién nacido con las tasas de mortalidad del año."
+    },
+    {
+      "slug": "internet",
+      "code": "IT.NET.USER.ZS",
+      "name": "Personas con internet",
+      "short": "Internet",
+      "unit": "percent",
+      "decimals": 1,
+      "direction": "up",
+      "note": "Porcentaje de la población que usó internet en los últimos tres meses."
+    },
+    {
+      "slug": "electricidad",
+      "code": "EG.ELC.ACCS.ZS",
+      "name": "Acceso a electricidad",
+      "short": "Electricidad",
+      "unit": "percent",
+      "decimals": 1,
+      "direction": "up",
+      "note": "Porcentaje de la población con acceso a electricidad."
+    },
+    {
+      "slug": "remesas",
+      "code": "BX.TRF.PWKR.DT.GD.ZS",
+      "name": "Remesas recibidas",
+      "short": "Remesas",
+      "unit": "percent",
+      "decimals": 1,
+      "direction": "neutral",
+      "note": "Remesas personales recibidas como porcentaje del PIB."
+    },
+    {
+      "slug": "exportaciones",
+      "code": "NE.EXP.GNFS.ZS",
+      "name": "Exportaciones",
+      "short": "Exportaciones",
+      "unit": "percent",
+      "decimals": 1,
+      "direction": "up",
+      "note": "Exportaciones de bienes y servicios como porcentaje del PIB."
+    }
+  ]
+}

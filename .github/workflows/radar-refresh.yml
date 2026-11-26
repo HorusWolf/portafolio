@@ -1,0 +1,53 @@
+name: Radar Nica data refresh
+
+on:
+  schedule:
+    # First day of every month, 06:00 UTC.
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: radar-nica
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch and validate World Bank data
+        run: npm run data
+
+      - name: Verify the snapshot and the chart math
+        run: |
+          npm ci
+          npm test
+          npm run typecheck
+
+      - name: Open a pull request only if the dataset changed
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "data: refresh World Bank indicators"
+          title: "data: refresh World Bank indicators"
+          body: |
+            Automated refresh of `radar-nica/public/data/indicadores.csv` and its manifest.
+
+            - The pipeline validates payload shape, finite values and Nicaragua's coverage
+              before writing anything.
+            - `etl/snapshot.mjs` regenerates the bundled JSON and verifies the sha256.
+            - Tests and typecheck ran on this branch.
+
+            Review the CSV diff before merging: every changed observation is visible line by line.
+          branch: radar/data-refresh
+          delete-branch: true
+          add-paths: |
+            radar-nica/public/data
+            radar-nica/src/data/observations.json

@@ -1,0 +1,195 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0e0c11;
+  --color-panel: #14121a;
+  --color-raised: #1b1822;
+  --color-ink: #f4f1ea;
+  --color-muted: #a8a2b4;
+  --color-faint: #7d7789;
+  --color-line: #2a2533;
+  --color-line-strong: #3b3446;
+  --color-accent: #d9a7ff;
+  --color-accent-soft: #241a2e;
+  --color-ok: #86e2b0;
+  --color-ok-soft: #12241c;
+  --color-warn: #f2c078;
+  --color-warn-soft: #241d12;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --font-serif: Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    background-image:
+      radial-gradient(circle at 18% -10%, #211a2b 0%, transparent 45%),
+      radial-gradient(circle at 92% 0%, #171627 0%, transparent 38%);
+    background-repeat: no-repeat;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background: var(--color-accent);
+    color: #1a1122;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
+  input,
+  button,
+  select,
+  textarea {
+    font: inherit;
+  }
+}
+
+@layer components {
+  .shell {
+    width: 100%;
+    max-width: 74rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.625rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--color-faint);
+  }
+
+  .panel {
+    border: 1px solid var(--color-line);
+    border-radius: 6px;
+    background: var(--color-panel);
+  }
+
+  .serif {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+
+  .ask-input {
+    width: 100%;
+    border: 1px solid var(--color-line-strong);
+    border-radius: 5px;
+    background: #100e15;
+    color: var(--color-ink);
+    padding: 0.85rem 1rem;
+    font-size: 1rem;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .ask-input::placeholder {
+    color: #6f687c;
+  }
+
+  .ask-input:focus {
+    outline: none;
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 3px rgba(217, 167, 255, 0.12);
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    border-radius: 5px;
+    border: 1px solid transparent;
+    padding: 0.7rem 1.1rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  }
+
+  .btn-accent {
+    background: var(--color-accent);
+    color: #1a1122;
+  }
+
+  .btn-accent:hover {
+    background: #e6c2ff;
+  }
+
+  .btn-ghost {
+    border-color: var(--color-line-strong);
+    color: var(--color-ink);
+    background: transparent;
+  }
+
+  .btn-ghost:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+  }
+
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    border-radius: 999px;
+    border: 1px solid var(--color-line);
+    padding: 0.16rem 0.55rem;
+    font-family: var(--font-mono);
+    font-size: 0.625rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+    white-space: nowrap;
+  }
+
+  .pill-ok {
+    border-color: #244434;
+    background: var(--color-ok-soft);
+    color: var(--color-ok);
+  }
+
+  .pill-warn {
+    border-color: #4a3a20;
+    background: var(--color-warn-soft);
+    color: var(--color-warn);
+  }
+
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.75rem;
+  }
+
+  .data-table th,
+  .data-table td {
+    border-bottom: 1px solid var(--color-line);
+    padding: 0.45rem 0.6rem;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .data-table thead th {
+    font-family: var(--font-mono);
+    font-size: 0.6rem;
+    font-weight: 500;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--color-faint);
+  }
+
+  .data-table tbody tr:hover {
+    background: rgba(217, 167, 255, 0.03);
+  }
+}

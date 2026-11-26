@@ -1,0 +1,201 @@
+{
+  "source": "World Bank Open Data",
+  "sourceUrl": "https://data.worldbank.org",
+  "api": "https://api.worldbank.org/v2/country/{countries}/indicator/{code}",
+  "license": "CC BY 4.0",
+  "fetchedAt": "2026-11-19T03:47:15.184Z",
+  "years": [
+    2000,
+    2024
+  ],
+  "rows": 2000,
+  "sha256": "fe1c48067b1e9812019fc9149783305be95426cffb26451c24bd3ae0febe8993",
+  "command": "node etl/pipeline.mjs",
+  "countries": [
+    {
+      "iso3": "NIC",
+      "name": "Nicaragua",
+      "focus": true
+    },
+    {
+      "iso3": "CRI",
+      "name": "Costa Rica"
+    },
+    {
+      "iso3": "HND",
+      "name": "Honduras"
+    },
+    {
+      "iso3": "GTM",
+      "name": "Guatemala"
+    },
+    {
+      "iso3": "SLV",
+      "name": "El Salvador"
+    },
+    {
+      "iso3": "PAN",
+      "name": "Panamá"
+    },
+    {
+      "iso3": "DOM",
+      "name": "República Dominicana"
+    },
+    {
+      "iso3": "MEX",
+      "name": "México"
+    }
+  ],
+  "indicators": [
+    {
+      "slug": "crecimiento-pib",
+      "code": "NY.GDP.MKTP.KD.ZG",
+      "name": "Crecimiento del PIB",
+      "observations": {
+        "NIC": 25,
+        "CRI": 25,
+        "HND": 25,
+        "GTM": 25,
+        "SLV": 25,
+        "PAN": 25,
+        "DOM": 25,
+        "MEX": 25
+      }
+    },
+    {
+      "slug": "pib-por-persona",
+      "code": "NY.GDP.PCAP.CD",
+      "name": "PIB por persona",
+      "observations": {
+        "NIC": 25,
+        "CRI": 25,
+        "HND": 25,
+        "GTM": 25,
+        "SLV": 25,
+        "PAN": 25,
+        "DOM": 25,
+        "MEX": 25
+      }
+    },
+    {
+      "slug": "inflacion",
+      "code": "FP.CPI.TOTL.ZG",
+      "name": "Inflación",
+      "observations": {
+        "NIC": 25,
+        "CRI": 25,
+        "HND": 25,
+        "GTM": 25,
+        "SLV": 25,
+        "PAN": 25,
+        "DOM": 25,
+        "MEX": 25
+      }
+    },
+    {
+      "slug": "desempleo",
+      "code": "SL.UEM.TOTL.ZS",
+      "name": "Desempleo",
+      "observations": {
+        "NIC": 25,
+        "CRI": 25,
+        "HND": 25,
+        "GTM": 25,
+        "SLV": 25,
+        "PAN": 25,
+        "DOM": 25,
+        "MEX": 25
+      }
+    },
+    {
+      "slug": "poblacion",
+      "code": "SP.POP.TOTL",
+      "name": "Población",
+      "observations": {
+        "NIC": 25,
+        "CRI": 25,
+        "HND": 25,
+        "GTM": 25,
+        "SLV": 25,
+        "PAN": 25,
+        "DOM": 25,
+        "MEX": 25
+      }
+    },
+    {
+      "slug": "esperanza-de-vida",
+      "code": "SP.DYN.LE00.IN",
+      "name": "Esperanza de vida",
+      "observations": {
+        "NIC": 25,
+        "CRI": 25,
+        "HND": 25,
+        "GTM": 25,
+        "SLV": 25,
+        "PAN": 25,
+        "DOM": 25,
+        "MEX": 25
+      }
+    },
+    {
+      "slug": "internet",
+      "code": "IT.NET.USER.ZS",
+      "name": "Personas con internet",
+      "observations": {
+        "NIC": 25,
+        "CRI": 25,
+        "HND": 25,
+        "GTM": 25,
+        "SLV": 25,
+        "PAN": 25,
+        "DOM": 25,
+        "MEX": 25
+      }
+    },
+    {
+      "slug": "electricidad",
+      "code": "EG.ELC.ACCS.ZS",
+      "name": "Acceso a electricidad",
+      "observations": {
+        "NIC": 25,
+        "CRI": 25,
+        "HND": 25,
+        "GTM": 25,
+        "SLV": 25,
+        "PAN": 25,
+        "DOM": 25,
+        "MEX": 25
+      }
+    },
+    {
+      "slug": "remesas",
+      "code": "BX.TRF.PWKR.DT.GD.ZS",
+      "name": "Remesas recibidas",
+      "observations": {
+        "NIC": 25,
+        "CRI": 25,
+        "HND": 25,
+        "GTM": 25,
+        "SLV": 25,
+        "PAN": 25,
+        "DOM": 25,
+        "MEX": 25
+      }
+    },
+    {
+      "slug": "exportaciones",
+      "code": "NE.EXP.GNFS.ZS",
+      "name": "Exportaciones",
+      "observations": {
+        "NIC": 25,
+        "CRI": 25,
+        "HND": 25,
+        "GTM": 25,
+        "SLV": 25,
+        "PAN": 25,
+        "DOM": 25,
+        "MEX": 25
+      }
+    }
+  ]
+}

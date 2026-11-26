@@ -1,0 +1,285 @@
+{
+  "corpus": {
+    "documents": 5,
+    "sections": 20,
+    "chunks": 22,
+    "terms": 423
+  },
+  "questions": 17,
+  "answerable": 14,
+  "unanswerable": 3,
+  "modes": {
+    "lexical": {
+      "topDocumentAt1": 1,
+      "sectionAt3": 1,
+      "citationAt1": 1,
+      "abstention": 1,
+      "answeredWithCitation": 1,
+      "answered": 14,
+      "abstained": 3
+    },
+    "hybrid": {
+      "topDocumentAt1": 1,
+      "sectionAt3": 1,
+      "citationAt1": 0.929,
+      "abstention": 1,
+      "answeredWithCitation": 1,
+      "answered": 14,
+      "abstained": 3
+    }
+  },
+  "cases": [
+    {
+      "id": "q01",
+      "question": "¿Cuánto es el viático nacional por día?",
+      "expected": "viaticos-2",
+      "lexical": {
+        "topSection": "viaticos-2",
+        "status": "answered",
+        "score": 8.72
+      },
+      "hybrid": {
+        "topSection": "viaticos-2",
+        "status": "answered",
+        "score": 8.72
+      }
+    },
+    {
+      "id": "q02",
+      "question": "¿Quién aprueba un viaje internacional?",
+      "expected": "viaticos-1",
+      "lexical": {
+        "topSection": "viaticos-1",
+        "status": "answered",
+        "score": 6.72
+      },
+      "hybrid": {
+        "topSection": "viaticos-1",
+        "status": "answered",
+        "score": 6.72
+      }
+    },
+    {
+      "id": "q03",
+      "question": "¿En cuánto tiempo debo presentar los comprobantes de viaje?",
+      "expected": "viaticos-3",
+      "lexical": {
+        "topSection": "viaticos-3",
+        "status": "answered",
+        "score": 5.04
+      },
+      "hybrid": {
+        "topSection": "viaticos-1",
+        "status": "answered",
+        "score": 2.46
+      }
+    },
+    {
+      "id": "q04",
+      "question": "¿Se reembolsan las bebidas alcohólicas?",
+      "expected": "viaticos-4",
+      "lexical": {
+        "topSection": "viaticos-4",
+        "status": "answered",
+        "score": 7.57
+      },
+      "hybrid": {
+        "topSection": "viaticos-4",
+        "status": "answered",
+        "score": 7.57
+      }
+    },
+    {
+      "id": "q05",
+      "question": "¿Cuántas cotizaciones necesito para una compra de 2,000 dólares?",
+      "expected": "compras-1",
+      "lexical": {
+        "topSection": "compras-1",
+        "status": "answered",
+        "score": 10.58
+      },
+      "hybrid": {
+        "topSection": "compras-1",
+        "status": "answered",
+        "score": 10.58
+      }
+    },
+    {
+      "id": "q06",
+      "question": "¿Cuándo se declara un conflicto de interés con un proveedor?",
+      "expected": "compras-3",
+      "lexical": {
+        "topSection": "compras-3",
+        "status": "answered",
+        "score": 5.48
+      },
+      "hybrid": {
+        "topSection": "compras-3",
+        "status": "answered",
+        "score": 5.48
+      }
+    },
+    {
+      "id": "q07",
+      "question": "¿A cuántos días se paga una factura de proveedor?",
+      "expected": "compras-4",
+      "lexical": {
+        "topSection": "compras-4",
+        "status": "answered",
+        "score": 6.94
+      },
+      "hybrid": {
+        "topSection": "compras-4",
+        "status": "answered",
+        "score": 6.94
+      }
+    },
+    {
+      "id": "q08",
+      "question": "¿Cuántos días puedo trabajar remoto por semana?",
+      "expected": "teletrabajo-1",
+      "lexical": {
+        "topSection": "teletrabajo-1",
+        "status": "answered",
+        "score": 7.26
+      },
+      "hybrid": {
+        "topSection": "teletrabajo-1",
+        "status": "answered",
+        "score": 7.26
+      }
+    },
+    {
+      "id": "q09",
+      "question": "¿Cuál es el horario núcleo del teletrabajo?",
+      "expected": "teletrabajo-2",
+      "lexical": {
+        "topSection": "teletrabajo-2",
+        "status": "answered",
+        "score": 7.42
+      },
+      "hybrid": {
+        "topSection": "teletrabajo-2",
+        "status": "answered",
+        "score": 7.42
+      }
+    },
+    {
+      "id": "q10",
+      "question": "¿Cuánto es el subsidio mensual de internet?",
+      "expected": "teletrabajo-3",
+      "lexical": {
+        "topSection": "teletrabajo-3",
+        "status": "answered",
+        "score": 7.85
+      },
+      "hybrid": {
+        "topSection": "teletrabajo-3",
+        "status": "answered",
+        "score": 7.85
+      }
+    },
+    {
+      "id": "q11",
+      "question": "¿Cuántos días de vacaciones acumulo al año?",
+      "expected": "vacaciones-1",
+      "lexical": {
+        "topSection": "vacaciones-1",
+        "status": "answered",
+        "score": 7.19
+      },
+      "hybrid": {
+        "topSection": "vacaciones-1",
+        "status": "answered",
+        "score": 7.19
+      }
+    },
+    {
+      "id": "q12",
+      "question": "¿Cuántos días de vacaciones puedo trasladar al año siguiente?",
+      "expected": "vacaciones-2",
+      "lexical": {
+        "topSection": "vacaciones-2",
+        "status": "answered",
+        "score": 10.35
+      },
+      "hybrid": {
+        "topSection": "vacaciones-2",
+        "status": "answered",
+        "score": 10.35
+      }
+    },
+    {
+      "id": "q13",
+      "question": "¿Dónde reporto un incidente de seguridad?",
+      "expected": "seguridad-3",
+      "lexical": {
+        "topSection": "seguridad-3",
+        "status": "answered",
+        "score": 5.04
+      },
+      "hybrid": {
+        "topSection": "seguridad-3",
+        "status": "answered",
+        "score": 5.04
+      }
+    },
+    {
+      "id": "q14",
+      "question": "¿Cuánto tiempo se conservan los respaldos de los sistemas?",
+      "expected": "seguridad-4",
+      "lexical": {
+        "topSection": "seguridad-4",
+        "status": "answered",
+        "score": 5.12
+      },
+      "hybrid": {
+        "topSection": "seguridad-4",
+        "status": "answered",
+        "score": 5.12
+      }
+    },
+    {
+      "id": "q15",
+      "question": "¿Cuál es el presupuesto de mercadeo para 2027?",
+      "lexical": {
+        "topSection": null,
+        "status": "abstained",
+        "score": 0
+      },
+      "hybrid": {
+        "topSection": "teletrabajo-3",
+        "status": "abstained",
+        "score": 0
+      }
+    },
+    {
+      "id": "q16",
+      "question": "¿Cómo solicito una visa de trabajo para otro país?",
+      "lexical": {
+        "topSection": "compras-4",
+        "status": "abstained",
+        "score": 2.72
+      },
+      "hybrid": {
+        "topSection": "teletrabajo-2",
+        "status": "abstained",
+        "score": 2.72
+      }
+    },
+    {
+      "id": "q17",
+      "question": "¿Cuántos empleados tiene la empresa?",
+      "lexical": {
+        "topSection": "seguridad-1",
+        "status": "abstained",
+        "score": 1.85
+      },
+      "hybrid": {
+        "topSection": "seguridad-1",
+        "status": "abstained",
+        "score": 1.85
+      }
+    }
+  ]
+}
