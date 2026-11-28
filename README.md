@@ -51,7 +51,8 @@ cd acta && npm install && npm test && npm run build
 ## Despliegue
 
 La guía completa —Vercel, Neon, dominio y DNS, subdominios y actualización programada— está
-en [`DEPLOY.md`](DEPLOY.md).
+en [`DEPLOY.md`](DEPLOY.md). El recorrido de revisión, proyecto por proyecto, está en
+[`REVIEW.md`](REVIEW.md).
 
 Resumen:
 
@@ -81,6 +82,7 @@ Resumen:
 ├─ radar-nica/           Explorador de indicadores + ETL
 ├─ acta/                 Asistente de documentos con citas
 ├─ .github/workflows/    Actualización mensual del dataset de Radar Nica
+├─ REVIEW.md             Guía para revisar los cuatro proyectos ya desplegados
 ├─ DEPLOY.md             Guía de despliegue paso a paso
 └─ README.md
 ```
