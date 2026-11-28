@@ -38,18 +38,19 @@ export const projectLinks = {
     repo: "",
   },
   cupo: {
-    // Completar con https://cupo.francisco-mejia.dev cuando el despliegue esté activo.
-    demo: "",
-    repo: "",
+    // URL provisional de Vercel. Cambiar por https://cupo.francisco-mejia.dev
+    // en cuanto el dominio esté registrado y verificado.
+    demo: "https://cupo-pi-opal.vercel.app",
+    repo: "https://github.com/HorusWolf/portafolio/tree/main/cupo",
   },
   "radar-nica": {
-    // Completar con https://datos.francisco-mejia.dev cuando el despliegue esté activo.
-    demo: "",
-    repo: "",
+    // URL provisional de Vercel. Cambiar por https://datos.francisco-mejia.dev.
+    demo: "https://radar-nica.vercel.app",
+    repo: "https://github.com/HorusWolf/portafolio/tree/main/radar-nica",
   },
   acta: {
-    // Completar con https://ia.francisco-mejia.dev cuando el despliegue esté activo.
-    demo: "",
-    repo: "",
+    // URL provisional de Vercel. Cambiar por https://ia.francisco-mejia.dev.
+    demo: "https://acta-theta.vercel.app",
+    repo: "https://github.com/HorusWolf/portafolio/tree/main/acta",
   },
 } as const;
