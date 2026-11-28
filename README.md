@@ -13,6 +13,18 @@ ningún número que no se pueda reproducir.
 Cada carpeta es una aplicación Next.js independiente con su propio `package.json`, pruebas y
 README. Este repositorio no usa workspaces: se despliega un proyecto de Vercel por carpeta.
 
+## En vivo
+
+| Proyecto | URL actual |
+| --- | --- |
+| Portafolio | https://portafolio-gamma-ten-49.vercel.app |
+| Cupo | https://cupo-pi-opal.vercel.app |
+| Radar Nica | https://radar-nica.vercel.app |
+| Acta | https://acta-theta.vercel.app |
+
+Las URLs de Vercel son provisionales: cuando `francisco-mejia.dev` esté registrado y apuntando a
+Vercel, los enlaces pasan a `cupo.`, `datos.` e `ia.francisco-mejia.dev`.
+
 ## Verificación rápida
 
 ```bash
@@ -38,7 +50,7 @@ cd acta && npm install && npm test && npm run build
 
 ## Despliegue
 
-La guía completa —Vercel, Neon, DNS en Namecheap, subdominios y actualización programada— está
+La guía completa —Vercel, Neon, dominio y DNS, subdominios y actualización programada— está
 en [`DEPLOY.md`](DEPLOY.md).
 
 Resumen:
@@ -46,7 +58,7 @@ Resumen:
 1. Un repositorio de GitHub con las cuatro carpetas.
 2. Cuatro proyectos de Vercel, cada uno con su *Root Directory*.
 3. Una base Neon para Cupo; los otros tres no tienen estado.
-4. Cuatro registros DNS en Namecheap.
+4. Un dominio del Student Pack (Name.com, `.dev` gratis un año) con los nameservers de Vercel.
 
 ## Principios del repositorio
 

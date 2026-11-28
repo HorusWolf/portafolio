@@ -10,9 +10,21 @@ gratuitos: Vercel Hobby, Neon Free y GitHub Actions.
 | GitHub | Repositorio y Actions | Pro (Student Pack) |
 | Vercel | Hosting de las cuatro apps | Hobby |
 | Neon | PostgreSQL de Cupo | Free |
-| Namecheap | Dominio y subdominios | Dominio gratuito del Student Pack |
+| Name.com | Dominio y subdominios | Dominio gratuito del Student Pack |
 
 Requisitos locales: Node 22+, Git y `npx vercel`.
+
+### Estado del despliegue
+
+Las cuatro apps ya están publicadas y verificadas. Mientras el dominio no esté registrado, estas son
+las URLs de producción:
+
+| Proyecto | URL |
+| --- | --- |
+| Portafolio | https://portafolio-gamma-ten-49.vercel.app |
+| Cupo | https://cupo-pi-opal.vercel.app |
+| Radar Nica | https://radar-nica.vercel.app |
+| Acta | https://acta-theta.vercel.app |
 
 ## 1. Repositorio
 
@@ -94,28 +106,51 @@ Para enviar correo real: crea una API key en Resend y verifica el dominio. Mient
 verificado, `CONTACT_FROM` debe quedarse en `onboarding@resend.dev` y `CONTACT_TO` debe ser el
 correo de tu cuenta de Resend.
 
-## 4. Dominio y DNS en Namecheap
+## 4. Dominio y DNS
 
-En Vercel, abre cada proyecto → **Settings → Domains → Add**, escribe el dominio y copia los
-registros que Vercel muestre. Los valores habituales:
+### Registrar el dominio (gratis con el Student Pack)
 
-| Tipo | Host | Valor | Proyecto |
-| --- | --- | --- | --- |
-| A | `@` | `76.76.21.21` | Portafolio |
-| CNAME | `www` | `cname.vercel-dns.com` | Portafolio |
-| CNAME | `cupo` | `cname.vercel-dns.com` | Cupo |
-| CNAME | `datos` | `cname.vercel-dns.com` | Radar Nica |
-| CNAME | `ia` | `cname.vercel-dns.com` | Acta |
+1. Entra a [education.github.com/pack](https://education.github.com/pack), busca **Name.com** y
+   reclama la oferta.
+2. Registra `francisco-mejia.dev` en Name.com aplicando el descuento de estudiante. La oferta cubre
+   un año en una de las extensiones elegibles (`.dev` está incluida).
+3. En Name.com: **My Domains → francisco-mejia.dev → Nameservers → Custom**. Reemplaza los
+   nameservers por:
 
-En Namecheap: **Domain List → Manage → Advanced DNS**. Borra los registros por defecto que
-entren en conflicto (el `CNAME` de `www` y el parking de `@`) y agrega los de la tabla. El TTL
-automático está bien.
+   ```
+   ns1.vercel-dns.com
+   ns2.vercel-dns.com
+   ```
+
+Con los nameservers apuntando a Vercel, la zona DNS queda administrada desde Vercel: el resto de
+los registros se crean ahí y no hay que volver a Name.com.
+
+> Alternativa: Namecheap regala un `.me` y .TECH un `.tech`. Si prefieres uno de esos, cambia el
+> dominio en `portfolio/src/content/site.ts` y en los `metadataBase` de las otras tres apps antes
+> de desplegar.
+
+### Apuntar los subdominios
+
+En Vercel, **Settings → Domains → Add** en cada proyecto:
+
+| Proyecto | Dominio |
+| --- | --- |
+| Portafolio | `francisco-mejia.dev` y `www.francisco-mejia.dev` (redirige al apex) |
+| Cupo | `cupo.francisco-mejia.dev` |
+| Radar Nica | `datos.francisco-mejia.dev` |
+| Acta | `ia.francisco-mejia.dev` |
+
+Los CNAME de los subdominios se pueden crear desde el panel de Vercel (tab **DNS**) o con la API,
+una vez que los nameservers hayan propagado:
+
+```bash
+npx vercel dns add francisco-mejia.dev cupo cname cname.vercel-dns.com
+npx vercel dns add francisco-mejia.dev datos cname cname.vercel-dns.com
+npx vercel dns add francisco-mejia.dev ia cname cname.vercel-dns.com
+```
 
 La emisión del certificado tarda entre uno y diez minutos. Vercel reintenta solo; no hace falta
 tocar nada.
-
-> Si usas el dominio `.me` gratuito del Student Pack, actívalo primero en Namecheap y espera a que
-> aparezca como activo antes de cambiar los nameservers o los registros.
 
 ## 5. Actualización mensual de Radar Nica
 
@@ -156,11 +191,11 @@ curl -I https://cupo.francisco-mejia.dev/b/barberia-el-centro
 En el navegador, la prueba que importa es la de Cupo: abre el mismo horario en dos pestañas y
 confirma dos reservas. La segunda debe mostrar «Ese horario acaba de ocuparse. Elige otro.»
 
-Con los dominios activos, completa `portfolio/src/content/site.ts` → `projectLinks` con las URLs
-reales y cambia `status` a `"live"` en `portfolio/src/content/projects.ts` para Cupo, Radar Nica
-y Acta. Vuelve a desplegar el portafolio. Mientras los enlaces estén vacíos, los casos de estudio
-muestran «Demo en camino» en lugar de un enlace roto. Ese cambio es el único que depende de que
-el DNS haya propagado.
+Con los dominios activos, cambia las URLs provisionales de `portfolio/src/content/site.ts` →
+`projectLinks` por `https://cupo.francisco-mejia.dev`, `https://datos.francisco-mejia.dev` y
+`https://ia.francisco-mejia.dev`, y vuelve a desplegar el portafolio. Mientras el dominio no exista,
+esos enlaces apuntan a las URLs de Vercel y funcionan. Ese cambio es el único que depende de que el
+DNS haya propagado.
 
 ## 7. Costos y límites
 

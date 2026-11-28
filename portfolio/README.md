@@ -68,7 +68,8 @@ npm run typecheck
 npx vercel --prod
 ```
 
-Dominio sugerido: `francisco-mejia.dev` (apex con `A 76.76.21.21` o los registros que indique Vercel).
+Dominio sugerido: `francisco-mejia.dev` (gratis un año con la oferta de Name.com del Student Pack;
+apunta los nameservers a Vercel y administra el DNS desde ahí).
 El proyecto es completamente estático salvo `/api/contact`.
 
 Variables opcionales:
