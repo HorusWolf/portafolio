@@ -3,7 +3,7 @@
   "sourceUrl": "https://data.worldbank.org",
   "api": "https://api.worldbank.org/v2/country/{countries}/indicator/{code}",
   "license": "CC BY 4.0",
-  "fetchedAt": "2026-11-19T03:47:15.184Z",
+  "fetchedAt": "2026-12-02T01:40:38.764Z",
   "years": [
     2000,
     2024
